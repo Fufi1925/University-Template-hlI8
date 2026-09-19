@@ -1,0 +1,760 @@
+{
+  "key": "study",
+  "name": "Study & University",
+  "emoji": "🎓",
+  "tagline": "Fächer, Lerngruppen und stille Arbeitsräume",
+  "premium": true,
+  "accent": "#0284C7",
+  "description": "Für Lerngruppen, Fachschaften und Uni-Communities: ein Kanal pro Fach, Lerngruppen, Prüfungsvorbereitung, ein Materialarchiv und stille Arbeitsräume, in denen wirklich gearbeitet wird.",
+  "highlights": [
+    "Eigene Kanäle für 10 Fachbereiche",
+    "Stille Lernräume mit Pomodoro-Kanälen",
+    "Prüfungs-, Hausarbeits- und Abgabe-Bereiche",
+    "Tutor-Rollen mit eigenem Sprechstundenraum"
+  ],
+  "roles": [
+    {
+      "key": "student",
+      "label": "Student",
+      "emoji": "🎓",
+      "colour": "#0284C7",
+      "tier": "member",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "freshman",
+      "label": "Ersti",
+      "emoji": "🐣",
+      "colour": "#38BDF8",
+      "tier": "member",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "tutor",
+      "label": "Tutor",
+      "emoji": "🧑‍🏫",
+      "colour": "#16A34A",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "lecturer",
+      "label": "Lehrkraft",
+      "emoji": "🏫",
+      "colour": "#2563EB",
+      "tier": "moderator",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "study_lead",
+      "label": "Studienleitung",
+      "emoji": "📚",
+      "colour": "#7C3AED",
+      "tier": "admin",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "alumni",
+      "label": "Ehemalige",
+      "emoji": "🎖️",
+      "colour": "#A16207",
+      "tier": "trusted",
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "label": "willkommen",
+      "emoji": "🚪",
+      "visibility": "gate",
+      "channels": [
+        {
+          "label": "willkommen",
+          "emoji": "👋",
+          "topic": "Willkommen! Verifiziere dich, um den Server zu sehen.",
+          "visibility": "readonly",
+          "guide": [
+            "Schön, dass du da bist.",
+            "Verifiziere dich nebenan, danach siehst du den gesamten Server."
+          ]
+        },
+        {
+          "label": "verifizieren",
+          "emoji": "✅",
+          "topic": "Hier verifizieren",
+          "widget": "verify"
+        },
+        {
+          "label": "regeln",
+          "emoji": "📜",
+          "topic": "Serverregeln",
+          "visibility": "readonly",
+          "widget": "rules"
+        },
+        {
+          "label": "haeufige-fragen",
+          "emoji": "❔",
+          "topic": "Häufig gestellte Fragen",
+          "visibility": "readonly",
+          "guide": [
+            "Die häufigsten Fragen und ihre Antworten.",
+            "Ist deine Frage nicht dabei, melde dich beim Team."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "information",
+      "emoji": "📌",
+      "visibility": "readonly",
+      "channels": [
+        {
+          "label": "ankuendigungen",
+          "emoji": "📢",
+          "kind": "news",
+          "topic": "Wichtige Ankündigungen",
+          "mode": "announce"
+        },
+        {
+          "label": "neuigkeiten",
+          "emoji": "🆕",
+          "topic": "Server- und Bot-Updates",
+          "mode": "announce"
+        },
+        {
+          "label": "rollen-vergabe",
+          "emoji": "🏷️",
+          "topic": "Rollen selbst vergeben",
+          "widget": "roles"
+        },
+        {
+          "label": "partner",
+          "emoji": "🤝",
+          "topic": "Unsere Partner",
+          "guide": [
+            "Server und Projekte, mit denen wir zusammenarbeiten."
+          ]
+        },
+        {
+          "label": "gewinnspiele",
+          "emoji": "🎁",
+          "topic": "Aktuelle Gewinnspiele",
+          "reactions": [
+            "🎉"
+          ]
+        },
+        {
+          "label": "team-vorstellung",
+          "emoji": "👥",
+          "topic": "Wer gehört zum Team?",
+          "guide": [
+            "Wer zum Team gehört und wofür zuständig ist."
+          ]
+        },
+        {
+          "label": "semesterplan",
+          "emoji": "📅",
+          "topic": "Termine und Fristen"
+        }
+      ]
+    },
+    {
+      "label": "campus",
+      "emoji": "🏫",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "allgemein",
+          "emoji": "💬",
+          "topic": "Allgemeiner Campus-Chat",
+          "guide": [
+            "Der Hauptchat für alles, was keinen eigenen Kanal hat."
+          ]
+        },
+        {
+          "label": "vorstellungen",
+          "emoji": "🙋",
+          "topic": "Stell dich vor"
+        },
+        {
+          "label": "kurze-fragen",
+          "emoji": "❓",
+          "topic": "Kurze Fragen"
+        },
+        {
+          "label": "motivation",
+          "emoji": "🔥",
+          "topic": "Motivation und Erfolge"
+        },
+        {
+          "label": "memes",
+          "emoji": "😂",
+          "topic": "Uni-Memes",
+          "mode": "media",
+          "reactions": [
+            "😂"
+          ]
+        },
+        {
+          "label": "bot-befehle",
+          "emoji": "🤖",
+          "topic": "Bot-Befehle",
+          "guide": [
+            "Bot-Befehle gehören hierher, damit sie den Hauptchat nicht zumüllen."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "faecher",
+      "emoji": "📗",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "mathematik",
+          "emoji": "➗",
+          "topic": "Mathematik"
+        },
+        {
+          "label": "informatik",
+          "emoji": "💻",
+          "topic": "Informatik"
+        },
+        {
+          "label": "physik",
+          "emoji": "⚛️",
+          "topic": "Physik"
+        },
+        {
+          "label": "chemie",
+          "emoji": "🧪",
+          "topic": "Chemie"
+        },
+        {
+          "label": "biologie",
+          "emoji": "🧬",
+          "topic": "Biologie"
+        },
+        {
+          "label": "wirtschaft",
+          "emoji": "📈",
+          "topic": "Wirtschaftswissenschaften"
+        },
+        {
+          "label": "jura",
+          "emoji": "⚖️",
+          "topic": "Rechtswissenschaften"
+        },
+        {
+          "label": "medizin",
+          "emoji": "🩺",
+          "topic": "Medizin"
+        },
+        {
+          "label": "sprachen",
+          "emoji": "🗣️",
+          "topic": "Sprachwissenschaften"
+        },
+        {
+          "label": "geisteswissenschaften",
+          "emoji": "🏛️",
+          "topic": "Geisteswissenschaften"
+        }
+      ]
+    },
+    {
+      "label": "lerngruppen",
+      "emoji": "👥",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "gruppensuche",
+          "emoji": "🔎",
+          "topic": "Lerngruppe finden",
+          "mode": "threads"
+        },
+        {
+          "label": "gruppe-1",
+          "emoji": "1️⃣",
+          "topic": "Lerngruppe 1"
+        },
+        {
+          "label": "gruppe-2",
+          "emoji": "2️⃣",
+          "topic": "Lerngruppe 2"
+        },
+        {
+          "label": "gruppe-3",
+          "emoji": "3️⃣",
+          "topic": "Lerngruppe 3"
+        },
+        {
+          "label": "gruppe-4",
+          "emoji": "4️⃣",
+          "topic": "Lerngruppe 4"
+        },
+        {
+          "label": "projektarbeit",
+          "emoji": "🧩",
+          "kind": "forum",
+          "topic": "Gruppenprojekte"
+        }
+      ]
+    },
+    {
+      "label": "pruefungen",
+      "emoji": "📝",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "pruefungstermine",
+          "emoji": "📅",
+          "topic": "Termine",
+          "visibility": "readonly"
+        },
+        {
+          "label": "altklausuren",
+          "emoji": "🗂️",
+          "topic": "Altklausuren und Übungen",
+          "guide": [
+            "Altklausuren und Übungsblätter.",
+            "Bitte nur teilen, was weitergegeben werden darf."
+          ]
+        },
+        {
+          "label": "lernplaene",
+          "emoji": "🗺️",
+          "topic": "Lernpläne teilen"
+        },
+        {
+          "label": "hausarbeiten",
+          "emoji": "📄",
+          "topic": "Hausarbeiten und Abgaben"
+        },
+        {
+          "label": "panikraum",
+          "emoji": "😰",
+          "topic": "Für den Tag vor der Prüfung",
+          "guide": [
+            "Für den Tag vor der Prüfung. Ihr schafft das."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "lernraeume",
+      "emoji": "🔇",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "eigenen-talk-erstellen",
+          "emoji": "➕",
+          "kind": "voice",
+          "user_limit": 1
+        },
+        {
+          "label": "stillarbeit-1",
+          "emoji": "🤫",
+          "kind": "voice"
+        },
+        {
+          "label": "stillarbeit-2",
+          "emoji": "🤫",
+          "kind": "voice"
+        },
+        {
+          "label": "pomodoro-25",
+          "emoji": "🍅",
+          "kind": "voice"
+        },
+        {
+          "label": "pomodoro-50",
+          "emoji": "🍅",
+          "kind": "voice"
+        },
+        {
+          "label": "lerngruppe-1",
+          "emoji": "👥",
+          "kind": "voice",
+          "user_limit": 6
+        },
+        {
+          "label": "lerngruppe-2",
+          "emoji": "👥",
+          "kind": "voice",
+          "user_limit": 6
+        },
+        {
+          "label": "sprechstunde",
+          "emoji": "🧑‍🏫",
+          "kind": "voice",
+          "user_limit": 8
+        },
+        {
+          "label": "praesentation",
+          "emoji": "📊",
+          "kind": "stage"
+        },
+        {
+          "label": "pause",
+          "emoji": "☕",
+          "kind": "voice"
+        },
+        {
+          "label": "abwesend",
+          "emoji": "💤",
+          "kind": "voice"
+        }
+      ]
+    },
+    {
+      "label": "materialien",
+      "emoji": "📚",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "skripte",
+          "emoji": "📑",
+          "topic": "Skripte und Folien"
+        },
+        {
+          "label": "buecher",
+          "emoji": "📖",
+          "topic": "Literaturempfehlungen"
+        },
+        {
+          "label": "werkzeuge",
+          "emoji": "🛠️",
+          "topic": "Nützliche Werkzeuge"
+        },
+        {
+          "label": "stipendien",
+          "emoji": "💰",
+          "topic": "Förderung und Stipendien"
+        },
+        {
+          "label": "stellenangebote",
+          "emoji": "💼",
+          "topic": "Werkstudentenstellen"
+        },
+        {
+          "label": "archiv",
+          "emoji": "🗄️",
+          "topic": "Vergangene Semester",
+          "visibility": "archive"
+        }
+      ]
+    },
+    {
+      "label": "campusleben",
+      "emoji": "🎉",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "veranstaltungen",
+          "emoji": "📅",
+          "topic": "Partys und Veranstaltungen"
+        },
+        {
+          "label": "hochschulsport",
+          "emoji": "⚽",
+          "topic": "Hochschulsport"
+        },
+        {
+          "label": "wohnen",
+          "emoji": "🏠",
+          "topic": "WG- und Zimmersuche"
+        },
+        {
+          "label": "mensa",
+          "emoji": "🍽️",
+          "topic": "Essen auf dem Campus"
+        },
+        {
+          "label": "freizeit-talk",
+          "emoji": "🎪",
+          "kind": "voice",
+          "user_limit": 20
+        }
+      ]
+    },
+    {
+      "label": "sprachen",
+      "emoji": "🌍",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch",
+          "emoji": "🇩🇪",
+          "topic": "Deutschsprachiger Chat — die Hauptsprache",
+          "slowmode": 3
+        },
+        {
+          "label": "english",
+          "emoji": "🇬🇧",
+          "topic": "English speaking chat",
+          "slowmode": 3
+        }
+      ]
+    },
+    {
+      "label": "sprach-talks",
+      "emoji": "🗣️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch-talk",
+          "emoji": "🇩🇪",
+          "kind": "voice"
+        },
+        {
+          "label": "english-talk",
+          "emoji": "🇬🇧",
+          "kind": "voice"
+        },
+        {
+          "label": "deutsch-talk-2",
+          "emoji": "🇩🇪",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "english-talk-2",
+          "emoji": "🇬🇧",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "vip bereich",
+      "emoji": "💎",
+      "visibility": "vip",
+      "channels": [
+        {
+          "label": "vip-chat",
+          "emoji": "💬",
+          "topic": "Exklusiv für VIPs und Booster"
+        },
+        {
+          "label": "vip-vorteile",
+          "emoji": "🎁",
+          "topic": "Deine Vorteile",
+          "visibility": "readonly"
+        },
+        {
+          "label": "vip-wuensche",
+          "emoji": "🌠",
+          "topic": "Wünsche und Rückmeldungen"
+        },
+        {
+          "label": "vip-talk",
+          "emoji": "🥂",
+          "kind": "voice",
+          "user_limit": 15
+        }
+      ]
+    },
+    {
+      "label": "hilfe",
+      "emoji": "🛟",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "ticket-eroeffnen",
+          "emoji": "🎫",
+          "topic": "Hier ein Support-Ticket öffnen",
+          "visibility": "readonly",
+          "widget": "ticket"
+        },
+        {
+          "label": "hilfe-und-support",
+          "emoji": "❓",
+          "kind": "forum",
+          "topic": "Frag die Community"
+        },
+        {
+          "label": "fehler-melden",
+          "emoji": "🐛",
+          "topic": "Fehler melden",
+          "mode": "threads"
+        },
+        {
+          "label": "vorschlaege",
+          "emoji": "💡",
+          "topic": "Ideen für den Server",
+          "mode": "threads",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        },
+        {
+          "label": "beschwerden",
+          "emoji": "📣",
+          "topic": "Beschwerden über Mitglieder",
+          "mode": "threads"
+        },
+        {
+          "label": "entbannungsantrag",
+          "emoji": "⚖️",
+          "topic": "Einspruch gegen eine Strafe",
+          "mode": "threads"
+        }
+      ]
+    },
+    {
+      "label": "team",
+      "emoji": "🛡️",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "team-chat",
+          "emoji": "💼",
+          "topic": "Interner Teamchat"
+        },
+        {
+          "label": "team-ankuendigungen",
+          "emoji": "📣",
+          "topic": "Ankündigungen fürs Team",
+          "mode": "announce"
+        },
+        {
+          "label": "aufgaben",
+          "emoji": "📋",
+          "topic": "Aufgaben und Zuständigkeiten",
+          "widget": "checklist"
+        },
+        {
+          "label": "bewerbungen",
+          "emoji": "🧾",
+          "topic": "Eingehende Bewerbungen",
+          "mode": "threads"
+        },
+        {
+          "label": "meldungen",
+          "emoji": "🚨",
+          "topic": "Gemeldete Vorfälle"
+        },
+        {
+          "label": "schichtplan",
+          "emoji": "🗓️",
+          "topic": "Wer hat wann Dienst?"
+        },
+        {
+          "label": "team-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "besprechungsraum",
+          "emoji": "🪑",
+          "kind": "voice",
+          "user_limit": 25
+        }
+      ]
+    },
+    {
+      "label": "leitung",
+      "emoji": "👑",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "leitungs-chat",
+          "emoji": "🏛️",
+          "topic": "Nur für die Serverleitung"
+        },
+        {
+          "label": "planung",
+          "emoji": "🗺️",
+          "topic": "Planung und Ausrichtung"
+        },
+        {
+          "label": "personal",
+          "emoji": "🧑‍💼",
+          "topic": "Personalthemen"
+        },
+        {
+          "label": "leitungs-talk",
+          "emoji": "🔐",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "logs",
+      "emoji": "📜",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "mod-logs",
+          "emoji": "🔨",
+          "topic": "Moderationsaktionen",
+          "mode": "log"
+        },
+        {
+          "label": "mitglieder-logs",
+          "emoji": "👥",
+          "topic": "Beitritte und Austritte",
+          "mode": "log"
+        },
+        {
+          "label": "nachrichten-logs",
+          "emoji": "✏️",
+          "topic": "Bearbeitete und gelöschte Nachrichten",
+          "mode": "log"
+        },
+        {
+          "label": "sprach-logs",
+          "emoji": "🔊",
+          "topic": "Voice-Aktivität",
+          "mode": "log"
+        },
+        {
+          "label": "rollen-logs",
+          "emoji": "🏷️",
+          "topic": "Rollenänderungen",
+          "mode": "log"
+        },
+        {
+          "label": "kanal-logs",
+          "emoji": "🗂️",
+          "topic": "Kanaländerungen",
+          "mode": "log"
+        },
+        {
+          "label": "social-logs",
+          "emoji": "📱",
+          "topic": "Social-Media-Feeds und Erwähnungen",
+          "mode": "log"
+        },
+        {
+          "label": "bot-logs",
+          "emoji": "🤖",
+          "topic": "Bot-Ereignisse",
+          "mode": "log"
+        },
+        {
+          "label": "einladungs-logs",
+          "emoji": "🔗",
+          "topic": "Einladungs-Tracking",
+          "mode": "log"
+        },
+        {
+          "label": "server-logs",
+          "emoji": "🗃️",
+          "topic": "Alles Übrige",
+          "mode": "log"
+        }
+      ]
+    }
+  ]
+}

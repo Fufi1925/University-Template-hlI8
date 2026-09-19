@@ -1,0 +1,574 @@
+{
+  "key": "support",
+  "name": "Support Center",
+  "emoji": "🛟",
+  "tagline": "Tickets, Wissensdatenbank und Eskalationsstufen",
+  "premium": true,
+  "accent": "#0EA5E9",
+  "description": "Ein Server, der auf Hilfe ausgelegt ist: Ticket-Forum, gepflegte Wissensdatenbank, klare Eskalationsstufen und ein Auswertungsbereich, in dem Qualität und Reaktionszeiten sichtbar werden.",
+  "highlights": [
+    "Ticket-Forum mit getrennten Eskalationsstufen",
+    "Oeffentliche Wissensdatenbank und häufige Fragen",
+    "Interner Qualitäts- und Auswertungsbereich",
+    "Sprechstundenräume mit Warteschlange"
+  ],
+  "roles": [
+    {
+      "key": "ticket_team",
+      "label": "Ticket Team",
+      "emoji": "🎫",
+      "colour": "#0EA5E9",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "specialist",
+      "label": "Fachberater",
+      "emoji": "🧠",
+      "colour": "#0891B2",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "escalation",
+      "label": "Eskalation",
+      "emoji": "🚨",
+      "colour": "#DC2626",
+      "tier": "moderator",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "quality",
+      "label": "Qualitaetsteam",
+      "emoji": "📈",
+      "colour": "#7C3AED",
+      "tier": "moderator",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "knowledge",
+      "label": "Wissensredaktion",
+      "emoji": "📚",
+      "colour": "#16A34A",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "label": "willkommen",
+      "emoji": "🚪",
+      "visibility": "gate",
+      "channels": [
+        {
+          "label": "willkommen",
+          "emoji": "👋",
+          "topic": "Willkommen! Verifiziere dich, um den Server zu sehen.",
+          "visibility": "readonly",
+          "guide": [
+            "Schön, dass du da bist.",
+            "Verifiziere dich nebenan, danach siehst du den gesamten Server."
+          ]
+        },
+        {
+          "label": "verifizieren",
+          "emoji": "✅",
+          "topic": "Hier verifizieren",
+          "widget": "verify"
+        },
+        {
+          "label": "regeln",
+          "emoji": "📜",
+          "topic": "Serverregeln",
+          "visibility": "readonly",
+          "widget": "rules"
+        },
+        {
+          "label": "haeufige-fragen",
+          "emoji": "❔",
+          "topic": "Häufig gestellte Fragen",
+          "visibility": "readonly",
+          "guide": [
+            "Die häufigsten Fragen und ihre Antworten.",
+            "Ist deine Frage nicht dabei, melde dich beim Team."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "information",
+      "emoji": "📌",
+      "visibility": "readonly",
+      "channels": [
+        {
+          "label": "ankuendigungen",
+          "emoji": "📢",
+          "kind": "news",
+          "topic": "Wichtige Ankündigungen",
+          "mode": "announce"
+        },
+        {
+          "label": "neuigkeiten",
+          "emoji": "🆕",
+          "topic": "Server- und Bot-Updates",
+          "mode": "announce"
+        },
+        {
+          "label": "rollen-vergabe",
+          "emoji": "🏷️",
+          "topic": "Rollen selbst vergeben",
+          "widget": "roles"
+        },
+        {
+          "label": "partner",
+          "emoji": "🤝",
+          "topic": "Unsere Partner",
+          "guide": [
+            "Server und Projekte, mit denen wir zusammenarbeiten."
+          ]
+        },
+        {
+          "label": "gewinnspiele",
+          "emoji": "🎁",
+          "topic": "Aktuelle Gewinnspiele",
+          "reactions": [
+            "🎉"
+          ]
+        },
+        {
+          "label": "team-vorstellung",
+          "emoji": "👥",
+          "topic": "Wer gehört zum Team?",
+          "guide": [
+            "Wer zum Team gehört und wofür zuständig ist."
+          ]
+        },
+        {
+          "label": "systemstatus",
+          "emoji": "🟢",
+          "topic": "Systemstatus und Störungen",
+          "mode": "announce"
+        }
+      ]
+    },
+    {
+      "label": "hilfe",
+      "emoji": "🛟",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "so-gehts",
+          "emoji": "👋",
+          "topic": "So bekommst du Hilfe",
+          "visibility": "readonly",
+          "guide": [
+            "Kurze Fragen direkt nebenan.",
+            "Alles, was länger dauert, gehört in ein Ticket."
+          ]
+        },
+        {
+          "label": "ticket-eroeffnen",
+          "emoji": "🎫",
+          "topic": "Hier ein Support-Ticket öffnen",
+          "visibility": "readonly",
+          "widget": "ticket"
+        },
+        {
+          "label": "tickets",
+          "emoji": "❓",
+          "kind": "forum",
+          "topic": "Erstelle hier dein Ticket"
+        },
+        {
+          "label": "kurze-fragen",
+          "emoji": "⚡",
+          "topic": "Kurze Fragen ohne Ticket"
+        },
+        {
+          "label": "community-hilfe",
+          "emoji": "🤝",
+          "topic": "Nutzer helfen Nutzern"
+        },
+        {
+          "label": "fehler-melden",
+          "emoji": "🐛",
+          "kind": "forum",
+          "topic": "Fehler melden"
+        },
+        {
+          "label": "funktionswuensche",
+          "emoji": "💡",
+          "kind": "forum",
+          "topic": "Wünsche einreichen",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "wissen",
+      "emoji": "📚",
+      "visibility": "readonly",
+      "channels": [
+        {
+          "label": "haeufige-fragen",
+          "emoji": "❔",
+          "topic": "Häufig gestellte Fragen",
+          "guide": [
+            "Die häufigsten Fragen und ihre Antworten.",
+            "Ist deine Frage nicht dabei, melde dich beim Team."
+          ]
+        },
+        {
+          "label": "anleitungen",
+          "emoji": "📖",
+          "topic": "Schritt-für-Schritt-Anleitungen"
+        },
+        {
+          "label": "problemloesungen",
+          "emoji": "🔧",
+          "topic": "Problemlösungen"
+        },
+        {
+          "label": "aenderungen",
+          "emoji": "🔄",
+          "topic": "Was hat sich geändert?"
+        },
+        {
+          "label": "bekannte-probleme",
+          "emoji": "⚠️",
+          "topic": "Bekannte Probleme"
+        }
+      ]
+    },
+    {
+      "label": "sprechstunde",
+      "emoji": "🎙️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "eigenen-talk-erstellen",
+          "emoji": "➕",
+          "kind": "voice",
+          "user_limit": 1
+        },
+        {
+          "label": "warteschlange",
+          "emoji": "⏳",
+          "kind": "voice"
+        },
+        {
+          "label": "support-raum-1",
+          "emoji": "🧑‍💻",
+          "kind": "voice",
+          "user_limit": 3
+        },
+        {
+          "label": "support-raum-2",
+          "emoji": "🧑‍💻",
+          "kind": "voice",
+          "user_limit": 3
+        },
+        {
+          "label": "support-raum-3",
+          "emoji": "🧑‍💻",
+          "kind": "voice",
+          "user_limit": 3
+        },
+        {
+          "label": "bildschirm-teilen",
+          "emoji": "🖥️",
+          "kind": "voice",
+          "user_limit": 5
+        }
+      ]
+    },
+    {
+      "label": "support intern",
+      "emoji": "🔧",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "tagesbriefing",
+          "emoji": "📋",
+          "topic": "Tagesbriefing"
+        },
+        {
+          "label": "eskalation",
+          "emoji": "🚨",
+          "topic": "Eskalierte Fälle"
+        },
+        {
+          "label": "wissensredaktion",
+          "emoji": "✍️",
+          "topic": "Artikel schreiben und pflegen"
+        },
+        {
+          "label": "schichtplan",
+          "emoji": "🗓️",
+          "topic": "Wer hat wann Dienst?"
+        },
+        {
+          "label": "interner-talk",
+          "emoji": "🎧",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "auswertung",
+      "emoji": "📈",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "statistiken",
+          "emoji": "📊",
+          "topic": "Zahlen und Trends"
+        },
+        {
+          "label": "qualitaet",
+          "emoji": "🏅",
+          "topic": "Qualitätssicherung"
+        },
+        {
+          "label": "rueckmeldungen",
+          "emoji": "💬",
+          "topic": "Was sagen die Nutzer?"
+        },
+        {
+          "label": "verbesserungen",
+          "emoji": "🚀",
+          "topic": "Maßnahmen"
+        }
+      ]
+    },
+    {
+      "label": "sprachen",
+      "emoji": "🌍",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch",
+          "emoji": "🇩🇪",
+          "topic": "Deutschsprachiger Chat — die Hauptsprache",
+          "slowmode": 3
+        },
+        {
+          "label": "english",
+          "emoji": "🇬🇧",
+          "topic": "English speaking chat",
+          "slowmode": 3
+        }
+      ]
+    },
+    {
+      "label": "sprach-talks",
+      "emoji": "🗣️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch-talk",
+          "emoji": "🇩🇪",
+          "kind": "voice"
+        },
+        {
+          "label": "english-talk",
+          "emoji": "🇬🇧",
+          "kind": "voice"
+        },
+        {
+          "label": "deutsch-talk-2",
+          "emoji": "🇩🇪",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "english-talk-2",
+          "emoji": "🇬🇧",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "community",
+      "emoji": "💬",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "allgemein",
+          "emoji": "💭",
+          "topic": "Allgemeiner Chat",
+          "guide": [
+            "Der Hauptchat für alles, was keinen eigenen Kanal hat."
+          ]
+        },
+        {
+          "label": "sonstiges",
+          "emoji": "🌙",
+          "topic": "Abseits vom Support"
+        },
+        {
+          "label": "plauder-talk",
+          "emoji": "☕",
+          "kind": "voice"
+        }
+      ]
+    },
+    {
+      "label": "team",
+      "emoji": "🛡️",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "team-chat",
+          "emoji": "💼",
+          "topic": "Interner Teamchat"
+        },
+        {
+          "label": "team-ankuendigungen",
+          "emoji": "📣",
+          "topic": "Ankündigungen fürs Team",
+          "mode": "announce"
+        },
+        {
+          "label": "aufgaben",
+          "emoji": "📋",
+          "topic": "Aufgaben und Zuständigkeiten",
+          "widget": "checklist"
+        },
+        {
+          "label": "bewerbungen",
+          "emoji": "🧾",
+          "topic": "Eingehende Bewerbungen",
+          "mode": "threads"
+        },
+        {
+          "label": "meldungen",
+          "emoji": "🚨",
+          "topic": "Gemeldete Vorfälle"
+        },
+        {
+          "label": "schichtplan",
+          "emoji": "🗓️",
+          "topic": "Wer hat wann Dienst?"
+        },
+        {
+          "label": "team-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "besprechungsraum",
+          "emoji": "🪑",
+          "kind": "voice",
+          "user_limit": 25
+        }
+      ]
+    },
+    {
+      "label": "leitung",
+      "emoji": "👑",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "leitungs-chat",
+          "emoji": "🏛️",
+          "topic": "Nur für die Serverleitung"
+        },
+        {
+          "label": "planung",
+          "emoji": "🗺️",
+          "topic": "Planung und Ausrichtung"
+        },
+        {
+          "label": "personal",
+          "emoji": "🧑‍💼",
+          "topic": "Personalthemen"
+        },
+        {
+          "label": "leitungs-talk",
+          "emoji": "🔐",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "logs",
+      "emoji": "📜",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "mod-logs",
+          "emoji": "🔨",
+          "topic": "Moderationsaktionen",
+          "mode": "log"
+        },
+        {
+          "label": "mitglieder-logs",
+          "emoji": "👥",
+          "topic": "Beitritte und Austritte",
+          "mode": "log"
+        },
+        {
+          "label": "nachrichten-logs",
+          "emoji": "✏️",
+          "topic": "Bearbeitete und gelöschte Nachrichten",
+          "mode": "log"
+        },
+        {
+          "label": "sprach-logs",
+          "emoji": "🔊",
+          "topic": "Voice-Aktivität",
+          "mode": "log"
+        },
+        {
+          "label": "rollen-logs",
+          "emoji": "🏷️",
+          "topic": "Rollenänderungen",
+          "mode": "log"
+        },
+        {
+          "label": "kanal-logs",
+          "emoji": "🗂️",
+          "topic": "Kanaländerungen",
+          "mode": "log"
+        },
+        {
+          "label": "social-logs",
+          "emoji": "📱",
+          "topic": "Social-Media-Feeds und Erwähnungen",
+          "mode": "log"
+        },
+        {
+          "label": "bot-logs",
+          "emoji": "🤖",
+          "topic": "Bot-Ereignisse",
+          "mode": "log"
+        },
+        {
+          "label": "einladungs-logs",
+          "emoji": "🔗",
+          "topic": "Einladungs-Tracking",
+          "mode": "log"
+        },
+        {
+          "label": "server-logs",
+          "emoji": "🗃️",
+          "topic": "Alles Übrige",
+          "mode": "log"
+        }
+      ]
+    }
+  ]
+}

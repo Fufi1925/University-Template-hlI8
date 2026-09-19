@@ -1,0 +1,707 @@
+{
+  "key": "creator",
+  "name": "Creator Studio",
+  "emoji": "🎬",
+  "tagline": "Inhalte planen, produzieren und vermarkten",
+  "premium": true,
+  "accent": "#F97316",
+  "description": "Für Content Creator und ihre Communities: getrennte Bereiche für Planung, Produktion, Rückmeldungen und Kooperationen, dazu ein abgeschirmter Geschäftsbereich für Verträge und Rechnungen.",
+  "highlights": [
+    "Produktionsablauf von der Idee bis zum Upload",
+    "Rückmelde-Kanäle mit Slowmode für Qualität",
+    "Kooperationsbereich, nur für Creator sichtbar",
+    "Aufnahmeräume getrennt nach Format"
+  ],
+  "roles": [
+    {
+      "key": "creator_pro",
+      "label": "Creator",
+      "emoji": "🎬",
+      "colour": "#F97316",
+      "tier": "trusted",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "editor",
+      "label": "Cutter",
+      "emoji": "✂️",
+      "colour": "#EA580C",
+      "tier": "trusted",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "thumbnail",
+      "label": "Thumbnail Designer",
+      "emoji": "🖼️",
+      "colour": "#FB923C",
+      "tier": "trusted",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "collab",
+      "label": "Kooperations Team",
+      "emoji": "🤝",
+      "colour": "#DB2777",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "sponsor",
+      "label": "Sponsor",
+      "emoji": "💰",
+      "colour": "#CA8A04",
+      "tier": "guest",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "moderator_chat",
+      "label": "Chat Moderator",
+      "emoji": "💬",
+      "colour": "#3B82F6",
+      "tier": "moderator",
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "label": "willkommen",
+      "emoji": "🚪",
+      "visibility": "gate",
+      "channels": [
+        {
+          "label": "willkommen",
+          "emoji": "👋",
+          "topic": "Willkommen! Verifiziere dich, um den Server zu sehen.",
+          "visibility": "readonly",
+          "guide": [
+            "Schön, dass du da bist.",
+            "Verifiziere dich nebenan, danach siehst du den gesamten Server."
+          ]
+        },
+        {
+          "label": "verifizieren",
+          "emoji": "✅",
+          "topic": "Hier verifizieren",
+          "widget": "verify"
+        },
+        {
+          "label": "regeln",
+          "emoji": "📜",
+          "topic": "Serverregeln",
+          "visibility": "readonly",
+          "widget": "rules"
+        },
+        {
+          "label": "haeufige-fragen",
+          "emoji": "❔",
+          "topic": "Häufig gestellte Fragen",
+          "visibility": "readonly",
+          "guide": [
+            "Die häufigsten Fragen und ihre Antworten.",
+            "Ist deine Frage nicht dabei, melde dich beim Team."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "information",
+      "emoji": "📌",
+      "visibility": "readonly",
+      "channels": [
+        {
+          "label": "ankuendigungen",
+          "emoji": "📢",
+          "kind": "news",
+          "topic": "Wichtige Ankündigungen",
+          "mode": "announce"
+        },
+        {
+          "label": "neuigkeiten",
+          "emoji": "🆕",
+          "topic": "Server- und Bot-Updates",
+          "mode": "announce"
+        },
+        {
+          "label": "rollen-vergabe",
+          "emoji": "🏷️",
+          "topic": "Rollen selbst vergeben",
+          "widget": "roles"
+        },
+        {
+          "label": "partner",
+          "emoji": "🤝",
+          "topic": "Unsere Partner",
+          "guide": [
+            "Server und Projekte, mit denen wir zusammenarbeiten."
+          ]
+        },
+        {
+          "label": "gewinnspiele",
+          "emoji": "🎁",
+          "topic": "Aktuelle Gewinnspiele",
+          "reactions": [
+            "🎉"
+          ]
+        },
+        {
+          "label": "team-vorstellung",
+          "emoji": "👥",
+          "topic": "Wer gehört zum Team?",
+          "guide": [
+            "Wer zum Team gehört und wofür zuständig ist."
+          ]
+        },
+        {
+          "label": "upload-plan",
+          "emoji": "📅",
+          "topic": "Wann kommt was?"
+        }
+      ]
+    },
+    {
+      "label": "community",
+      "emoji": "💬",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "allgemein",
+          "emoji": "💭",
+          "topic": "Allgemeiner Chat",
+          "guide": [
+            "Der Hauptchat für alles, was keinen eigenen Kanal hat."
+          ]
+        },
+        {
+          "label": "themenwuensche",
+          "emoji": "💡",
+          "topic": "Themenwünsche",
+          "mode": "threads",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        },
+        {
+          "label": "fragen",
+          "emoji": "❓",
+          "topic": "Fragen an den Creator"
+        },
+        {
+          "label": "clips",
+          "emoji": "🎞️",
+          "topic": "Clips aus Videos und Streams",
+          "mode": "media",
+          "reactions": [
+            "🔥"
+          ]
+        },
+        {
+          "label": "memes",
+          "emoji": "😂",
+          "topic": "Memes",
+          "mode": "media",
+          "reactions": [
+            "😂"
+          ]
+        },
+        {
+          "label": "bot-befehle",
+          "emoji": "🤖",
+          "topic": "Bot-Befehle",
+          "guide": [
+            "Bot-Befehle gehören hierher, damit sie den Hauptchat nicht zumüllen."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "produktion",
+      "emoji": "🎬",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "ideen",
+          "emoji": "💡",
+          "kind": "forum",
+          "topic": "Ideensammlung",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        },
+        {
+          "label": "skripte",
+          "emoji": "📝",
+          "topic": "Skripte und Konzepte"
+        },
+        {
+          "label": "aufnahme",
+          "emoji": "🎥",
+          "topic": "Aufnahmeplanung"
+        },
+        {
+          "label": "schnitt",
+          "emoji": "✂️",
+          "topic": "Schnitt und Nachbearbeitung"
+        },
+        {
+          "label": "thumbnails",
+          "emoji": "🖼️",
+          "topic": "Thumbnail-Entwürfe",
+          "mode": "media"
+        },
+        {
+          "label": "endkontrolle",
+          "emoji": "🔍",
+          "topic": "Letzter Check vor Upload"
+        },
+        {
+          "label": "veroeffentlicht",
+          "emoji": "✅",
+          "topic": "Veröffentlicht",
+          "visibility": "archive"
+        }
+      ]
+    },
+    {
+      "label": "rueckmeldungen",
+      "emoji": "🔍",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "video-feedback",
+          "emoji": "🎬",
+          "topic": "Rückmeldung zu Videos",
+          "slowmode": 60
+        },
+        {
+          "label": "stream-feedback",
+          "emoji": "🟣",
+          "topic": "Rückmeldung zu Streams",
+          "slowmode": 60
+        },
+        {
+          "label": "design-feedback",
+          "emoji": "🎨",
+          "topic": "Rückmeldung zu Grafiken",
+          "slowmode": 60
+        },
+        {
+          "label": "statistiken",
+          "emoji": "📊",
+          "topic": "Zahlen und Reichweite",
+          "visibility": "staff"
+        }
+      ]
+    },
+    {
+      "label": "geschaeftlich",
+      "emoji": "💼",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "kooperationen",
+          "emoji": "🤝",
+          "topic": "Kooperationsanfragen"
+        },
+        {
+          "label": "sponsoring",
+          "emoji": "💰",
+          "topic": "Sponsoring"
+        },
+        {
+          "label": "vertraege",
+          "emoji": "📄",
+          "topic": "Verträge"
+        },
+        {
+          "label": "rechnungen",
+          "emoji": "🧾",
+          "topic": "Rechnungen"
+        },
+        {
+          "label": "geschaefts-talk",
+          "emoji": "🔐",
+          "kind": "voice",
+          "user_limit": 8
+        }
+      ]
+    },
+    {
+      "label": "zusammenarbeit",
+      "emoji": "🤝",
+      "visibility": "member",
+      "channels": [
+        {
+          "label": "kooperations-boerse",
+          "emoji": "📌",
+          "topic": "Offene Kooperationen"
+        },
+        {
+          "label": "creator-lounge",
+          "emoji": "☕",
+          "topic": "Austausch unter Creators"
+        },
+        {
+          "label": "gegenseitige-werbung",
+          "emoji": "🔁",
+          "topic": "Gegenseitige Promo"
+        },
+        {
+          "label": "kooperations-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "studio",
+      "emoji": "🔊",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "eigenen-talk-erstellen",
+          "emoji": "➕",
+          "kind": "voice",
+          "user_limit": 1
+        },
+        {
+          "label": "aufnahme-1",
+          "emoji": "🔴",
+          "kind": "voice",
+          "user_limit": 4
+        },
+        {
+          "label": "aufnahme-2",
+          "emoji": "🔴",
+          "kind": "voice",
+          "user_limit": 4
+        },
+        {
+          "label": "podcast",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 6
+        },
+        {
+          "label": "gemeinsam-schauen",
+          "emoji": "📺",
+          "kind": "voice",
+          "user_limit": 20
+        },
+        {
+          "label": "community-treff",
+          "emoji": "☕",
+          "kind": "voice"
+        },
+        {
+          "label": "fragerunde",
+          "emoji": "❔",
+          "kind": "stage"
+        },
+        {
+          "label": "abwesend",
+          "emoji": "💤",
+          "kind": "voice"
+        }
+      ]
+    },
+    {
+      "label": "social media",
+      "emoji": "📱",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "instagram",
+          "emoji": "📸",
+          "topic": "Instagram-Beiträge",
+          "mode": "media"
+        },
+        {
+          "label": "tiktok",
+          "emoji": "🎵",
+          "topic": "TikTok-Clips",
+          "mode": "media"
+        },
+        {
+          "label": "youtube",
+          "emoji": "▶️",
+          "topic": "YouTube-Uploads",
+          "mode": "media"
+        },
+        {
+          "label": "twitch",
+          "emoji": "🟣",
+          "topic": "Twitch-Streams",
+          "mode": "media"
+        },
+        {
+          "label": "x-twitter",
+          "emoji": "🐦",
+          "topic": "Beiträge von X",
+          "mode": "media"
+        },
+        {
+          "label": "eigenwerbung",
+          "emoji": "📣",
+          "topic": "Eigene Projekte vorstellen",
+          "slowmode": 300,
+          "guide": [
+            "Eigene Projekte vorstellen — ein Beitrag pro Person, kein Spam."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "sprachen",
+      "emoji": "🌍",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch",
+          "emoji": "🇩🇪",
+          "topic": "Deutschsprachiger Chat — die Hauptsprache",
+          "slowmode": 3
+        },
+        {
+          "label": "english",
+          "emoji": "🇬🇧",
+          "topic": "English speaking chat",
+          "slowmode": 3
+        }
+      ]
+    },
+    {
+      "label": "sprach-talks",
+      "emoji": "🗣️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch-talk",
+          "emoji": "🇩🇪",
+          "kind": "voice"
+        },
+        {
+          "label": "english-talk",
+          "emoji": "🇬🇧",
+          "kind": "voice"
+        },
+        {
+          "label": "deutsch-talk-2",
+          "emoji": "🇩🇪",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "english-talk-2",
+          "emoji": "🇬🇧",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "vip bereich",
+      "emoji": "💎",
+      "visibility": "vip",
+      "channels": [
+        {
+          "label": "vip-chat",
+          "emoji": "💬",
+          "topic": "Exklusiv für VIPs und Booster"
+        },
+        {
+          "label": "vip-vorteile",
+          "emoji": "🎁",
+          "topic": "Deine Vorteile",
+          "visibility": "readonly"
+        },
+        {
+          "label": "vip-wuensche",
+          "emoji": "🌠",
+          "topic": "Wünsche und Rückmeldungen"
+        },
+        {
+          "label": "vip-talk",
+          "emoji": "🥂",
+          "kind": "voice",
+          "user_limit": 15
+        }
+      ]
+    },
+    {
+      "label": "hilfe",
+      "emoji": "🛟",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "ticket-eroeffnen",
+          "emoji": "🎫",
+          "topic": "Hier ein Support-Ticket öffnen",
+          "visibility": "readonly",
+          "widget": "ticket"
+        },
+        {
+          "label": "hilfe-und-support",
+          "emoji": "❓",
+          "kind": "forum",
+          "topic": "Frag die Community"
+        },
+        {
+          "label": "fehler-melden",
+          "emoji": "🐛",
+          "topic": "Fehler melden",
+          "mode": "threads"
+        },
+        {
+          "label": "vorschlaege",
+          "emoji": "💡",
+          "topic": "Ideen für den Server",
+          "mode": "threads",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        },
+        {
+          "label": "beschwerden",
+          "emoji": "📣",
+          "topic": "Beschwerden über Mitglieder",
+          "mode": "threads"
+        },
+        {
+          "label": "entbannungsantrag",
+          "emoji": "⚖️",
+          "topic": "Einspruch gegen eine Strafe",
+          "mode": "threads"
+        }
+      ]
+    },
+    {
+      "label": "team",
+      "emoji": "🛡️",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "team-chat",
+          "emoji": "💼",
+          "topic": "Interner Teamchat"
+        },
+        {
+          "label": "team-ankuendigungen",
+          "emoji": "📣",
+          "topic": "Ankündigungen fürs Team",
+          "mode": "announce"
+        },
+        {
+          "label": "aufgaben",
+          "emoji": "📋",
+          "topic": "Aufgaben und Zuständigkeiten",
+          "widget": "checklist"
+        },
+        {
+          "label": "bewerbungen",
+          "emoji": "🧾",
+          "topic": "Eingehende Bewerbungen",
+          "mode": "threads"
+        },
+        {
+          "label": "meldungen",
+          "emoji": "🚨",
+          "topic": "Gemeldete Vorfälle"
+        },
+        {
+          "label": "schichtplan",
+          "emoji": "🗓️",
+          "topic": "Wer hat wann Dienst?"
+        },
+        {
+          "label": "team-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "besprechungsraum",
+          "emoji": "🪑",
+          "kind": "voice",
+          "user_limit": 25
+        }
+      ]
+    },
+    {
+      "label": "logs",
+      "emoji": "📜",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "mod-logs",
+          "emoji": "🔨",
+          "topic": "Moderationsaktionen",
+          "mode": "log"
+        },
+        {
+          "label": "mitglieder-logs",
+          "emoji": "👥",
+          "topic": "Beitritte und Austritte",
+          "mode": "log"
+        },
+        {
+          "label": "nachrichten-logs",
+          "emoji": "✏️",
+          "topic": "Bearbeitete und gelöschte Nachrichten",
+          "mode": "log"
+        },
+        {
+          "label": "sprach-logs",
+          "emoji": "🔊",
+          "topic": "Voice-Aktivität",
+          "mode": "log"
+        },
+        {
+          "label": "rollen-logs",
+          "emoji": "🏷️",
+          "topic": "Rollenänderungen",
+          "mode": "log"
+        },
+        {
+          "label": "kanal-logs",
+          "emoji": "🗂️",
+          "topic": "Kanaländerungen",
+          "mode": "log"
+        },
+        {
+          "label": "social-logs",
+          "emoji": "📱",
+          "topic": "Social-Media-Feeds und Erwähnungen",
+          "mode": "log"
+        },
+        {
+          "label": "bot-logs",
+          "emoji": "🤖",
+          "topic": "Bot-Ereignisse",
+          "mode": "log"
+        },
+        {
+          "label": "einladungs-logs",
+          "emoji": "🔗",
+          "topic": "Einladungs-Tracking",
+          "mode": "log"
+        },
+        {
+          "label": "server-logs",
+          "emoji": "🗃️",
+          "topic": "Alles Übrige",
+          "mode": "log"
+        }
+      ]
+    }
+  ]
+}

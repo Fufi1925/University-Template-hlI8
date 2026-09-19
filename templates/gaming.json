@@ -1,0 +1,781 @@
+{
+  "key": "gaming",
+  "name": "Gaming Pro Hub",
+  "emoji": "🎮",
+  "tagline": "Squads, Turniere und ein Kanal pro Spiel",
+  "premium": true,
+  "accent": "#22D3EE",
+  "description": "Für Gaming-Communities, die mehr als einen Sprachkanal brauchen: eigene Bereiche pro Spiel, Mitspielersuche, Turnierverwaltung, Coaching und viele Squad-Räume in unterschiedlichen Größen.",
+  "highlights": [
+    "Eigene Kanäle für 12 Spiele plus Mitspielersuche",
+    "18 Sprachkanäle: zu zweit, zu dritt, Squad und Turnierräume",
+    "Turnier- und Scrim-Verwaltung mit eigener Rollengruppe",
+    "Clip-, Highlight- und Coaching-Bereiche"
+  ],
+  "roles": [
+    {
+      "key": "gamer",
+      "label": "Gamer",
+      "emoji": "🎮",
+      "colour": "#22D3EE",
+      "tier": "member",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "competitive",
+      "label": "Turnierspieler",
+      "emoji": "🏆",
+      "colour": "#F59E0B",
+      "tier": "trusted",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "coach",
+      "label": "Coach",
+      "emoji": "🧠",
+      "colour": "#8B5CF6",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "tournament",
+      "label": "Turnier Team",
+      "emoji": "🎯",
+      "colour": "#E11D48",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "caster",
+      "label": "Kommentator",
+      "emoji": "🎙️",
+      "colour": "#0EA5E9",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "clipper",
+      "label": "Clip Creator",
+      "emoji": "🎬",
+      "colour": "#F97316",
+      "tier": "trusted",
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "label": "willkommen",
+      "emoji": "🚪",
+      "visibility": "gate",
+      "channels": [
+        {
+          "label": "willkommen",
+          "emoji": "👋",
+          "topic": "Willkommen! Verifiziere dich, um den Server zu sehen.",
+          "visibility": "readonly",
+          "guide": [
+            "Schön, dass du da bist.",
+            "Verifiziere dich nebenan, danach siehst du den gesamten Server."
+          ]
+        },
+        {
+          "label": "verifizieren",
+          "emoji": "✅",
+          "topic": "Hier verifizieren",
+          "widget": "verify"
+        },
+        {
+          "label": "regeln",
+          "emoji": "📜",
+          "topic": "Serverregeln",
+          "visibility": "readonly",
+          "widget": "rules"
+        },
+        {
+          "label": "haeufige-fragen",
+          "emoji": "❔",
+          "topic": "Häufig gestellte Fragen",
+          "visibility": "readonly",
+          "guide": [
+            "Die häufigsten Fragen und ihre Antworten.",
+            "Ist deine Frage nicht dabei, melde dich beim Team."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "information",
+      "emoji": "📌",
+      "visibility": "readonly",
+      "channels": [
+        {
+          "label": "ankuendigungen",
+          "emoji": "📢",
+          "kind": "news",
+          "topic": "Wichtige Ankündigungen",
+          "mode": "announce"
+        },
+        {
+          "label": "neuigkeiten",
+          "emoji": "🆕",
+          "topic": "Server- und Bot-Updates",
+          "mode": "announce"
+        },
+        {
+          "label": "rollen-vergabe",
+          "emoji": "🏷️",
+          "topic": "Rollen selbst vergeben",
+          "widget": "roles"
+        },
+        {
+          "label": "partner",
+          "emoji": "🤝",
+          "topic": "Unsere Partner",
+          "guide": [
+            "Server und Projekte, mit denen wir zusammenarbeiten."
+          ]
+        },
+        {
+          "label": "gewinnspiele",
+          "emoji": "🎁",
+          "topic": "Aktuelle Gewinnspiele",
+          "reactions": [
+            "🎉"
+          ]
+        },
+        {
+          "label": "team-vorstellung",
+          "emoji": "👥",
+          "topic": "Wer gehört zum Team?",
+          "guide": [
+            "Wer zum Team gehört und wofür zuständig ist."
+          ]
+        },
+        {
+          "label": "patchnotes",
+          "emoji": "🩹",
+          "topic": "Patchnotes der Spiele",
+          "mode": "announce"
+        }
+      ]
+    },
+    {
+      "label": "spiele",
+      "emoji": "🎮",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "gaming-allgemein",
+          "emoji": "💬",
+          "topic": "Allgemeiner Gaming-Chat"
+        },
+        {
+          "label": "valorant",
+          "emoji": "🔫",
+          "topic": "Valorant"
+        },
+        {
+          "label": "league-of-legends",
+          "emoji": "⚔️",
+          "topic": "League of Legends"
+        },
+        {
+          "label": "counter-strike",
+          "emoji": "💣",
+          "topic": "Counter-Strike"
+        },
+        {
+          "label": "fortnite",
+          "emoji": "🏗️",
+          "topic": "Fortnite"
+        },
+        {
+          "label": "minecraft",
+          "emoji": "⛏️",
+          "topic": "Minecraft"
+        },
+        {
+          "label": "gta-rp",
+          "emoji": "🚗",
+          "topic": "GTA und Rollenspiel"
+        },
+        {
+          "label": "rocket-league",
+          "emoji": "🚀",
+          "topic": "Rocket League"
+        },
+        {
+          "label": "apex-legends",
+          "emoji": "🎯",
+          "topic": "Apex Legends"
+        },
+        {
+          "label": "call-of-duty",
+          "emoji": "🪖",
+          "topic": "Call of Duty"
+        },
+        {
+          "label": "indie-spiele",
+          "emoji": "🕹️",
+          "topic": "Indie und Geheimtipps"
+        },
+        {
+          "label": "klassiker",
+          "emoji": "👾",
+          "topic": "Retro und Klassiker"
+        }
+      ]
+    },
+    {
+      "label": "mitspieler",
+      "emoji": "🔎",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "mitspieler-suche",
+          "emoji": "📣",
+          "topic": "Mitspieler finden",
+          "mode": "threads"
+        },
+        {
+          "label": "ranked-suche",
+          "emoji": "🏅",
+          "topic": "Ranked-Mitspieler"
+        },
+        {
+          "label": "entspannt-zocken",
+          "emoji": "🎲",
+          "topic": "Ohne Druck spielen"
+        },
+        {
+          "label": "scrims",
+          "emoji": "⚔️",
+          "topic": "Scrims und Übungsspiele"
+        },
+        {
+          "label": "team-suche",
+          "emoji": "🧩",
+          "topic": "Feste Teams finden",
+          "mode": "threads"
+        }
+      ]
+    },
+    {
+      "label": "turniere",
+      "emoji": "🏆",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "turnier-news",
+          "emoji": "📢",
+          "kind": "news",
+          "topic": "Turnier-Ankündigungen",
+          "visibility": "readonly",
+          "mode": "announce"
+        },
+        {
+          "label": "turnier-anmeldung",
+          "emoji": "📝",
+          "topic": "Anmeldung"
+        },
+        {
+          "label": "turnierbaum",
+          "emoji": "🗂️",
+          "topic": "Turnierbäume"
+        },
+        {
+          "label": "ergebnisse",
+          "emoji": "📊",
+          "topic": "Ergebnisse",
+          "visibility": "readonly",
+          "mode": "announce"
+        },
+        {
+          "label": "coaching",
+          "emoji": "🧠",
+          "kind": "forum",
+          "topic": "Coaching-Anfragen"
+        },
+        {
+          "label": "spielanalyse",
+          "emoji": "🎞️",
+          "topic": "Aufzeichnungen analysieren"
+        }
+      ]
+    },
+    {
+      "label": "clips",
+      "emoji": "🎬",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "highlights",
+          "emoji": "⭐",
+          "topic": "Deine besten Momente",
+          "slowmode": 60,
+          "mode": "media",
+          "reactions": [
+            "🔥"
+          ]
+        },
+        {
+          "label": "fails",
+          "emoji": "💀",
+          "topic": "Weniger gute Momente",
+          "mode": "media"
+        },
+        {
+          "label": "setups",
+          "emoji": "🖥️",
+          "topic": "Zeig dein Setup",
+          "mode": "media"
+        },
+        {
+          "label": "bildschirmfotos",
+          "emoji": "📸",
+          "topic": "Bildschirmfotos",
+          "mode": "media"
+        },
+        {
+          "label": "streams",
+          "emoji": "🟣",
+          "topic": "Wer streamt gerade?"
+        }
+      ]
+    },
+    {
+      "label": "squad talks",
+      "emoji": "🔊",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "eigenen-talk-erstellen",
+          "emoji": "➕",
+          "kind": "voice",
+          "user_limit": 1
+        },
+        {
+          "label": "lobby",
+          "emoji": "🎙️",
+          "kind": "voice"
+        },
+        {
+          "label": "zu-zweit-1",
+          "emoji": "👥",
+          "kind": "voice",
+          "user_limit": 2
+        },
+        {
+          "label": "zu-zweit-2",
+          "emoji": "👥",
+          "kind": "voice",
+          "user_limit": 2
+        },
+        {
+          "label": "zu-dritt-1",
+          "emoji": "👨‍👩‍👦",
+          "kind": "voice",
+          "user_limit": 3
+        },
+        {
+          "label": "zu-dritt-2",
+          "emoji": "👨‍👩‍👦",
+          "kind": "voice",
+          "user_limit": 3
+        },
+        {
+          "label": "squad-1",
+          "emoji": "🛡️",
+          "kind": "voice",
+          "user_limit": 5
+        },
+        {
+          "label": "squad-2",
+          "emoji": "🛡️",
+          "kind": "voice",
+          "user_limit": 5
+        },
+        {
+          "label": "squad-3",
+          "emoji": "🛡️",
+          "kind": "voice",
+          "user_limit": 5
+        },
+        {
+          "label": "grossgruppe-1",
+          "emoji": "⚔️",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "grossgruppe-2",
+          "emoji": "⚔️",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "scrim-a",
+          "emoji": "🅰️",
+          "kind": "voice",
+          "user_limit": 6
+        },
+        {
+          "label": "scrim-b",
+          "emoji": "🅱️",
+          "kind": "voice",
+          "user_limit": 6
+        },
+        {
+          "label": "turnier-1",
+          "emoji": "🏆",
+          "kind": "voice",
+          "user_limit": 12
+        },
+        {
+          "label": "turnier-2",
+          "emoji": "🏆",
+          "kind": "voice",
+          "user_limit": 12
+        },
+        {
+          "label": "kommentar-buehne",
+          "emoji": "🎙️",
+          "kind": "stage"
+        },
+        {
+          "label": "chill-ecke",
+          "emoji": "☕",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "musik",
+          "emoji": "🎶",
+          "kind": "voice"
+        },
+        {
+          "label": "abwesend",
+          "emoji": "💤",
+          "kind": "voice"
+        }
+      ]
+    },
+    {
+      "label": "sprachen",
+      "emoji": "🌍",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch",
+          "emoji": "🇩🇪",
+          "topic": "Deutschsprachiger Chat — die Hauptsprache",
+          "slowmode": 3
+        },
+        {
+          "label": "english",
+          "emoji": "🇬🇧",
+          "topic": "English speaking chat",
+          "slowmode": 3
+        }
+      ]
+    },
+    {
+      "label": "sprach-talks",
+      "emoji": "🗣️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch-talk",
+          "emoji": "🇩🇪",
+          "kind": "voice"
+        },
+        {
+          "label": "english-talk",
+          "emoji": "🇬🇧",
+          "kind": "voice"
+        },
+        {
+          "label": "deutsch-talk-2",
+          "emoji": "🇩🇪",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "english-talk-2",
+          "emoji": "🇬🇧",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "social media",
+      "emoji": "📱",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "instagram",
+          "emoji": "📸",
+          "topic": "Instagram-Beiträge",
+          "mode": "media"
+        },
+        {
+          "label": "tiktok",
+          "emoji": "🎵",
+          "topic": "TikTok-Clips",
+          "mode": "media"
+        },
+        {
+          "label": "youtube",
+          "emoji": "▶️",
+          "topic": "YouTube-Uploads",
+          "mode": "media"
+        },
+        {
+          "label": "twitch",
+          "emoji": "🟣",
+          "topic": "Twitch-Streams",
+          "mode": "media"
+        },
+        {
+          "label": "x-twitter",
+          "emoji": "🐦",
+          "topic": "Beiträge von X",
+          "mode": "media"
+        },
+        {
+          "label": "eigenwerbung",
+          "emoji": "📣",
+          "topic": "Eigene Projekte vorstellen",
+          "slowmode": 300,
+          "guide": [
+            "Eigene Projekte vorstellen — ein Beitrag pro Person, kein Spam."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "vip bereich",
+      "emoji": "💎",
+      "visibility": "vip",
+      "channels": [
+        {
+          "label": "vip-chat",
+          "emoji": "💬",
+          "topic": "Exklusiv für VIPs und Booster"
+        },
+        {
+          "label": "vip-vorteile",
+          "emoji": "🎁",
+          "topic": "Deine Vorteile",
+          "visibility": "readonly"
+        },
+        {
+          "label": "vip-wuensche",
+          "emoji": "🌠",
+          "topic": "Wünsche und Rückmeldungen"
+        },
+        {
+          "label": "vip-talk",
+          "emoji": "🥂",
+          "kind": "voice",
+          "user_limit": 15
+        }
+      ]
+    },
+    {
+      "label": "hilfe",
+      "emoji": "🛟",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "ticket-eroeffnen",
+          "emoji": "🎫",
+          "topic": "Hier ein Support-Ticket öffnen",
+          "visibility": "readonly",
+          "widget": "ticket"
+        },
+        {
+          "label": "support",
+          "emoji": "❓",
+          "kind": "forum",
+          "topic": "Hilfe vom Team"
+        },
+        {
+          "label": "technik-hilfe",
+          "emoji": "🛠️",
+          "topic": "Technische Probleme"
+        },
+        {
+          "label": "fehler-melden",
+          "emoji": "🐛",
+          "topic": "Fehler melden",
+          "mode": "threads"
+        },
+        {
+          "label": "vorschlaege",
+          "emoji": "💡",
+          "topic": "Vorschläge",
+          "mode": "threads",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "team",
+      "emoji": "🛡️",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "team-chat",
+          "emoji": "💼",
+          "topic": "Interner Teamchat"
+        },
+        {
+          "label": "team-ankuendigungen",
+          "emoji": "📣",
+          "topic": "Ankündigungen fürs Team",
+          "mode": "announce"
+        },
+        {
+          "label": "aufgaben",
+          "emoji": "📋",
+          "topic": "Aufgaben und Zuständigkeiten",
+          "widget": "checklist"
+        },
+        {
+          "label": "bewerbungen",
+          "emoji": "🧾",
+          "topic": "Eingehende Bewerbungen",
+          "mode": "threads"
+        },
+        {
+          "label": "meldungen",
+          "emoji": "🚨",
+          "topic": "Gemeldete Vorfälle"
+        },
+        {
+          "label": "schichtplan",
+          "emoji": "🗓️",
+          "topic": "Wer hat wann Dienst?"
+        },
+        {
+          "label": "team-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "besprechungsraum",
+          "emoji": "🪑",
+          "kind": "voice",
+          "user_limit": 25
+        }
+      ]
+    },
+    {
+      "label": "leitung",
+      "emoji": "👑",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "leitungs-chat",
+          "emoji": "🏛️",
+          "topic": "Nur für die Serverleitung"
+        },
+        {
+          "label": "planung",
+          "emoji": "🗺️",
+          "topic": "Planung und Ausrichtung"
+        },
+        {
+          "label": "personal",
+          "emoji": "🧑‍💼",
+          "topic": "Personalthemen"
+        },
+        {
+          "label": "leitungs-talk",
+          "emoji": "🔐",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "logs",
+      "emoji": "📜",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "mod-logs",
+          "emoji": "🔨",
+          "topic": "Moderationsaktionen",
+          "mode": "log"
+        },
+        {
+          "label": "mitglieder-logs",
+          "emoji": "👥",
+          "topic": "Beitritte und Austritte",
+          "mode": "log"
+        },
+        {
+          "label": "nachrichten-logs",
+          "emoji": "✏️",
+          "topic": "Bearbeitete und gelöschte Nachrichten",
+          "mode": "log"
+        },
+        {
+          "label": "sprach-logs",
+          "emoji": "🔊",
+          "topic": "Voice-Aktivität",
+          "mode": "log"
+        },
+        {
+          "label": "rollen-logs",
+          "emoji": "🏷️",
+          "topic": "Rollenänderungen",
+          "mode": "log"
+        },
+        {
+          "label": "kanal-logs",
+          "emoji": "🗂️",
+          "topic": "Kanaländerungen",
+          "mode": "log"
+        },
+        {
+          "label": "social-logs",
+          "emoji": "📱",
+          "topic": "Social-Media-Feeds und Erwähnungen",
+          "mode": "log"
+        },
+        {
+          "label": "bot-logs",
+          "emoji": "🤖",
+          "topic": "Bot-Ereignisse",
+          "mode": "log"
+        },
+        {
+          "label": "einladungs-logs",
+          "emoji": "🔗",
+          "topic": "Einladungs-Tracking",
+          "mode": "log"
+        },
+        {
+          "label": "server-logs",
+          "emoji": "🗃️",
+          "topic": "Alles Übrige",
+          "mode": "log"
+        }
+      ]
+    }
+  ]
+}

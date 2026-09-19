@@ -1,0 +1,794 @@
+{
+  "key": "rp",
+  "name": "RP Server",
+  "emoji": "🎭",
+  "tagline": "Roleplay mit Fraktionen, Behörden und Wirtschaft",
+  "premium": false,
+  "accent": "#9333EA",
+  "description": "Ein durchgeplanter Roleplay-Server auf Deutsch. Die Reihenfolge ist bewusst gewählt: Flughafen und Verify zuerst, dann Regelwerke, RP-Start, Fraktionen, Behörden und Wirtschaft. Dazu abgeschirmte Team-, Büro- und Log-Bereiche.",
+  "highlights": [
+    "Bewusste Reihenfolge: Flughafen → Verify → Regelwerk → RP",
+    "Eigene Bereiche für Fraktionen, Behörden und Wirtschaft",
+    "Viele RP-Talks inklusive Funk- und Gerichtssaal",
+    "Getrennte Büro- und Aktenbereiche für das High-Team"
+  ],
+  "roles": [
+    {
+      "key": "roleplayer",
+      "label": "Roleplayer",
+      "emoji": "🎭",
+      "colour": "#7C3AED",
+      "tier": "member",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "whitelist",
+      "label": "Whitelist",
+      "emoji": "📝",
+      "colour": "#8B5CF6",
+      "tier": "trusted",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "faction_lead",
+      "label": "Fraktionsleitung",
+      "emoji": "🏴",
+      "colour": "#A21CAF",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "gov",
+      "label": "Behoerde",
+      "emoji": "🏛️",
+      "colour": "#0EA5E9",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "emergency",
+      "label": "Rettungsdienst",
+      "emoji": "🚑",
+      "colour": "#EF4444",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "police",
+      "label": "Polizei",
+      "emoji": "🚓",
+      "colour": "#2563EB",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "rp_event",
+      "label": "RP Event Team",
+      "emoji": "🎬",
+      "colour": "#C026D3",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "supporter_rp",
+      "label": "RP Support",
+      "emoji": "🧭",
+      "colour": "#14B8A6",
+      "tier": "helper",
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "label": "flughafen",
+      "emoji": "✈️",
+      "visibility": "gate",
+      "channels": [
+        {
+          "label": "ankunft",
+          "emoji": "🛬",
+          "topic": "Hier landest du. Willkommen!",
+          "visibility": "readonly"
+        },
+        {
+          "label": "einreise",
+          "emoji": "🛂",
+          "topic": "Einreiseformalitäten"
+        },
+        {
+          "label": "abflug",
+          "emoji": "🛫",
+          "topic": "Abmeldung vom Server"
+        },
+        {
+          "label": "flughafen-info",
+          "emoji": "📋",
+          "topic": "Alles zum Einstieg",
+          "visibility": "readonly"
+        },
+        {
+          "label": "fundbuero",
+          "emoji": "🧳",
+          "topic": "Verlorenes und Gefundenes"
+        }
+      ]
+    },
+    {
+      "label": "verifizierung",
+      "emoji": "✅",
+      "visibility": "gate",
+      "channels": [
+        {
+          "label": "verifizieren",
+          "emoji": "🔓",
+          "topic": "Verifizierung starten",
+          "widget": "verify"
+        },
+        {
+          "label": "verify-info",
+          "emoji": "📖",
+          "topic": "So läuft die Verifizierung",
+          "visibility": "readonly"
+        },
+        {
+          "label": "verify-fragen",
+          "emoji": "❔",
+          "topic": "Fragen zur Verifizierung"
+        },
+        {
+          "label": "whitelist-antrag",
+          "emoji": "📝",
+          "topic": "Whitelist beantragen"
+        }
+      ]
+    },
+    {
+      "label": "regelwerk",
+      "emoji": "📜",
+      "visibility": "readonly",
+      "channels": [
+        {
+          "label": "serverregeln",
+          "emoji": "⚖️",
+          "topic": "Die verbindlichen Serverregeln",
+          "widget": "rules"
+        },
+        {
+          "label": "rp-regeln",
+          "emoji": "🎭",
+          "topic": "Roleplay-spezifische Regeln"
+        },
+        {
+          "label": "fraktionsregeln",
+          "emoji": "🏴",
+          "topic": "Regeln für Fraktionen"
+        },
+        {
+          "label": "strafenkatalog",
+          "emoji": "📕",
+          "topic": "Welche Strafe folgt worauf"
+        },
+        {
+          "label": "regel-aenderungen",
+          "emoji": "🔄",
+          "topic": "Änderungen am Regelwerk",
+          "mode": "announce"
+        }
+      ]
+    },
+    {
+      "label": "rp start",
+      "emoji": "🚀",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "ankuendigungen",
+          "emoji": "📢",
+          "kind": "news",
+          "topic": "Server-News",
+          "visibility": "readonly",
+          "mode": "announce"
+        },
+        {
+          "label": "stadt-nachrichten",
+          "emoji": "📰",
+          "topic": "Was passiert in der Stadt?",
+          "mode": "announce"
+        },
+        {
+          "label": "charaktere",
+          "emoji": "🧑‍🎤",
+          "topic": "Stelle deinen Charakter vor",
+          "slowmode": 120
+        },
+        {
+          "label": "steckbriefe",
+          "emoji": "📇",
+          "topic": "Charakter-Steckbriefe"
+        },
+        {
+          "label": "rp-suche",
+          "emoji": "🔍",
+          "topic": "Mitspieler für Szenen finden"
+        },
+        {
+          "label": "ooc-chat",
+          "emoji": "💬",
+          "topic": "Ausserhalb des Rollenspiels"
+        }
+      ]
+    },
+    {
+      "label": "fraktionen",
+      "emoji": "🏴",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "fraktions-news",
+          "emoji": "📣",
+          "topic": "Neues aus den Fraktionen",
+          "visibility": "readonly",
+          "mode": "announce"
+        },
+        {
+          "label": "fraktionssuche",
+          "emoji": "🔎",
+          "topic": "Fraktion gesucht?"
+        },
+        {
+          "label": "fraktions-bewerbung",
+          "emoji": "📨",
+          "topic": "Fraktionsbewerbungen"
+        },
+        {
+          "label": "buendnisse",
+          "emoji": "🤝",
+          "topic": "Bündnisse und Konflikte"
+        },
+        {
+          "label": "fraktions-chat",
+          "emoji": "💼",
+          "topic": "Übergreifender Austausch"
+        },
+        {
+          "label": "fraktions-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 20
+        }
+      ]
+    },
+    {
+      "label": "behoerden",
+      "emoji": "🏛️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "polizei",
+          "emoji": "🚓",
+          "topic": "Polizeidienststelle"
+        },
+        {
+          "label": "rettungsdienst",
+          "emoji": "🚑",
+          "topic": "Rettungsdienst und Krankenhaus"
+        },
+        {
+          "label": "justiz",
+          "emoji": "⚖️",
+          "topic": "Gericht und Anwälte"
+        },
+        {
+          "label": "stadtverwaltung",
+          "emoji": "🏢",
+          "topic": "Verwaltung und Bürgeramt"
+        },
+        {
+          "label": "fahndung",
+          "emoji": "🚨",
+          "topic": "Aktuelle Fahndungen"
+        },
+        {
+          "label": "notruf",
+          "emoji": "📞",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "gerichtssaal",
+          "emoji": "👨‍⚖️",
+          "kind": "voice",
+          "user_limit": 25
+        }
+      ]
+    },
+    {
+      "label": "wirtschaft",
+      "emoji": "💰",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "marktplatz",
+          "emoji": "🛒",
+          "topic": "Kaufen und verkaufen",
+          "slowmode": 60
+        },
+        {
+          "label": "fahrzeuge",
+          "emoji": "🚗",
+          "topic": "Fahrzeughandel"
+        },
+        {
+          "label": "immobilien",
+          "emoji": "🏠",
+          "topic": "Häuser und Grundstücke"
+        },
+        {
+          "label": "stellenangebote",
+          "emoji": "💼",
+          "topic": "Jobs in der Stadt"
+        },
+        {
+          "label": "werbung",
+          "emoji": "📺",
+          "topic": "Werbung für dein Unternehmen",
+          "slowmode": 600
+        }
+      ]
+    },
+    {
+      "label": "rp talks",
+      "emoji": "🎙️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "eigenen-talk-erstellen",
+          "emoji": "➕",
+          "kind": "voice",
+          "user_limit": 1
+        },
+        {
+          "label": "stadt-1",
+          "emoji": "🏙️",
+          "kind": "voice"
+        },
+        {
+          "label": "stadt-2",
+          "emoji": "🌆",
+          "kind": "voice"
+        },
+        {
+          "label": "stadt-3",
+          "emoji": "🌃",
+          "kind": "voice"
+        },
+        {
+          "label": "funk-polizei",
+          "emoji": "📻",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "funk-rettung",
+          "emoji": "🚨",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "fraktion-a",
+          "emoji": "🅰️",
+          "kind": "voice",
+          "user_limit": 12
+        },
+        {
+          "label": "fraktion-b",
+          "emoji": "🅱️",
+          "kind": "voice",
+          "user_limit": 12
+        },
+        {
+          "label": "privat-1",
+          "emoji": "🔒",
+          "kind": "voice",
+          "user_limit": 4
+        },
+        {
+          "label": "privat-2",
+          "emoji": "🔒",
+          "kind": "voice",
+          "user_limit": 4
+        },
+        {
+          "label": "warteraum",
+          "emoji": "⏳",
+          "kind": "voice"
+        },
+        {
+          "label": "abwesend",
+          "emoji": "💤",
+          "kind": "voice"
+        }
+      ]
+    },
+    {
+      "label": "sprachen",
+      "emoji": "🌍",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch",
+          "emoji": "🇩🇪",
+          "topic": "Deutschsprachiger Chat — die Hauptsprache",
+          "slowmode": 3
+        },
+        {
+          "label": "english",
+          "emoji": "🇬🇧",
+          "topic": "English speaking chat",
+          "slowmode": 3
+        }
+      ]
+    },
+    {
+      "label": "sprach-talks",
+      "emoji": "🗣️",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "deutsch-talk",
+          "emoji": "🇩🇪",
+          "kind": "voice"
+        },
+        {
+          "label": "english-talk",
+          "emoji": "🇬🇧",
+          "kind": "voice"
+        },
+        {
+          "label": "deutsch-talk-2",
+          "emoji": "🇩🇪",
+          "kind": "voice",
+          "user_limit": 10
+        },
+        {
+          "label": "english-talk-2",
+          "emoji": "🇬🇧",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "freizeit",
+      "emoji": "🎲",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "sonstiges",
+          "emoji": "🌙",
+          "topic": "Alles ausserhalb des RP"
+        },
+        {
+          "label": "memes",
+          "emoji": "😂",
+          "topic": "Memes aus der Stadt",
+          "mode": "media",
+          "reactions": [
+            "😂"
+          ]
+        },
+        {
+          "label": "clips",
+          "emoji": "🎬",
+          "topic": "Deine besten Szenen",
+          "mode": "media",
+          "reactions": [
+            "🔥"
+          ]
+        },
+        {
+          "label": "bildschirmfotos",
+          "emoji": "📸",
+          "topic": "Bilder aus dem RP",
+          "mode": "media"
+        },
+        {
+          "label": "bot-befehle",
+          "emoji": "🤖",
+          "topic": "Bot-Befehle",
+          "guide": [
+            "Bot-Befehle gehören hierher, damit sie den Hauptchat nicht zumüllen."
+          ]
+        },
+        {
+          "label": "freizeit-talk",
+          "emoji": "☕",
+          "kind": "voice"
+        }
+      ]
+    },
+    {
+      "label": "hilfe",
+      "emoji": "🛟",
+      "visibility": "public",
+      "channels": [
+        {
+          "label": "ticket-eroeffnen",
+          "emoji": "🎫",
+          "topic": "Hier ein Support-Ticket öffnen",
+          "visibility": "readonly",
+          "widget": "ticket"
+        },
+        {
+          "label": "support",
+          "emoji": "❓",
+          "kind": "forum",
+          "topic": "Tickets und Hilfe"
+        },
+        {
+          "label": "fehler-melden",
+          "emoji": "🐛",
+          "topic": "Fehler melden",
+          "mode": "threads"
+        },
+        {
+          "label": "beschwerden",
+          "emoji": "📣",
+          "topic": "Beschwerden über Spieler",
+          "mode": "threads"
+        },
+        {
+          "label": "entbannungsantrag",
+          "emoji": "⚖️",
+          "topic": "Entbannungsanträge",
+          "mode": "threads"
+        },
+        {
+          "label": "vorschlaege",
+          "emoji": "💡",
+          "topic": "Ideen für die Stadt",
+          "mode": "threads",
+          "reactions": [
+            "👍",
+            "👎"
+          ]
+        },
+        {
+          "label": "warteschlange",
+          "emoji": "⏱️",
+          "kind": "voice"
+        },
+        {
+          "label": "support-1",
+          "emoji": "🧑‍💻",
+          "kind": "voice",
+          "user_limit": 3
+        },
+        {
+          "label": "support-2",
+          "emoji": "🧑‍💻",
+          "kind": "voice",
+          "user_limit": 3
+        }
+      ]
+    },
+    {
+      "label": "vip bereich",
+      "emoji": "💎",
+      "visibility": "vip",
+      "channels": [
+        {
+          "label": "vip-chat",
+          "emoji": "💬",
+          "topic": "Exklusiv für VIPs und Booster"
+        },
+        {
+          "label": "vip-vorteile",
+          "emoji": "🎁",
+          "topic": "Deine Vorteile",
+          "visibility": "readonly"
+        },
+        {
+          "label": "vip-wuensche",
+          "emoji": "🌠",
+          "topic": "Wünsche und Rückmeldungen"
+        },
+        {
+          "label": "vip-talk",
+          "emoji": "🥂",
+          "kind": "voice",
+          "user_limit": 15
+        }
+      ]
+    },
+    {
+      "label": "team",
+      "emoji": "🛡️",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "team-chat",
+          "emoji": "💼",
+          "topic": "Interner Teamchat"
+        },
+        {
+          "label": "team-ankuendigungen",
+          "emoji": "📣",
+          "topic": "Ankündigungen fürs Team",
+          "mode": "announce"
+        },
+        {
+          "label": "aufgaben",
+          "emoji": "📋",
+          "topic": "Aufgaben und Zuständigkeiten",
+          "widget": "checklist"
+        },
+        {
+          "label": "bewerbungen",
+          "emoji": "🧾",
+          "topic": "Eingehende Bewerbungen",
+          "mode": "threads"
+        },
+        {
+          "label": "meldungen",
+          "emoji": "🚨",
+          "topic": "Gemeldete Vorfälle"
+        },
+        {
+          "label": "schichtplan",
+          "emoji": "🗓️",
+          "topic": "Wer hat wann Dienst?"
+        },
+        {
+          "label": "team-talk",
+          "emoji": "🎙️",
+          "kind": "voice",
+          "user_limit": 15
+        },
+        {
+          "label": "besprechungsraum",
+          "emoji": "🪑",
+          "kind": "voice",
+          "user_limit": 25
+        }
+      ]
+    },
+    {
+      "label": "bueros",
+      "emoji": "💼",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "buero-leitung",
+          "emoji": "🗝️",
+          "topic": "Büro der Serverleitung"
+        },
+        {
+          "label": "buero-entwicklung",
+          "emoji": "🛠️",
+          "topic": "Entwicklung und Skripte"
+        },
+        {
+          "label": "buero-personal",
+          "emoji": "🧑‍💼",
+          "topic": "Personalakten"
+        },
+        {
+          "label": "akten",
+          "emoji": "🗄️",
+          "topic": "Archiv",
+          "visibility": "archive"
+        },
+        {
+          "label": "besprechung",
+          "emoji": "🪑",
+          "kind": "voice",
+          "user_limit": 12
+        }
+      ]
+    },
+    {
+      "label": "leitung",
+      "emoji": "👑",
+      "visibility": "leadership",
+      "channels": [
+        {
+          "label": "leitungs-chat",
+          "emoji": "🏛️",
+          "topic": "Nur für die Serverleitung"
+        },
+        {
+          "label": "planung",
+          "emoji": "🗺️",
+          "topic": "Planung und Ausrichtung"
+        },
+        {
+          "label": "personal",
+          "emoji": "🧑‍💼",
+          "topic": "Personalthemen"
+        },
+        {
+          "label": "leitungs-talk",
+          "emoji": "🔐",
+          "kind": "voice",
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "label": "logs",
+      "emoji": "📜",
+      "visibility": "staff",
+      "channels": [
+        {
+          "label": "mod-logs",
+          "emoji": "🔨",
+          "topic": "Moderationsaktionen",
+          "mode": "log"
+        },
+        {
+          "label": "mitglieder-logs",
+          "emoji": "👥",
+          "topic": "Beitritte und Austritte",
+          "mode": "log"
+        },
+        {
+          "label": "nachrichten-logs",
+          "emoji": "✏️",
+          "topic": "Bearbeitete und gelöschte Nachrichten",
+          "mode": "log"
+        },
+        {
+          "label": "sprach-logs",
+          "emoji": "🔊",
+          "topic": "Voice-Aktivität",
+          "mode": "log"
+        },
+        {
+          "label": "rollen-logs",
+          "emoji": "🏷️",
+          "topic": "Rollenänderungen",
+          "mode": "log"
+        },
+        {
+          "label": "kanal-logs",
+          "emoji": "🗂️",
+          "topic": "Kanaländerungen",
+          "mode": "log"
+        },
+        {
+          "label": "social-logs",
+          "emoji": "📱",
+          "topic": "Social-Media-Feeds und Erwähnungen",
+          "mode": "log"
+        },
+        {
+          "label": "bot-logs",
+          "emoji": "🤖",
+          "topic": "Bot-Ereignisse",
+          "mode": "log"
+        },
+        {
+          "label": "einladungs-logs",
+          "emoji": "🔗",
+          "topic": "Einladungs-Tracking",
+          "mode": "log"
+        },
+        {
+          "label": "server-logs",
+          "emoji": "🗃️",
+          "topic": "Alles Übrige",
+          "mode": "log"
+        }
+      ]
+    }
+  ]
+}
